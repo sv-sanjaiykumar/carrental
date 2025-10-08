@@ -83,4 +83,5 @@ class DefaultFirebaseOptions {
     authDomain: 'car-rental-backend-ef0c8.firebaseapp.com',
     storageBucket: 'car-rental-backend-ef0c8.firebasestorage.app',
   );
+
 }
