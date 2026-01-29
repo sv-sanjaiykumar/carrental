@@ -1,3 +1,4 @@
+import 'package:carrental/presentation/pages/car_details_page.dart';
 import 'package:carrental/presentation/pages/onboarding_page.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/material.dart';
